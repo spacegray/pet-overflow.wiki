@@ -1,1 +1,1 @@
-Contributors: [Ayla Basha](https://wwww.github.com/spacegray), [Sam Ortega](https://www.github.com/alsm867), [Valeria Reynoso](https://www.github.com/valeriareynososf), [David A. Rogers](https://www.github.com/9ziggy9)
+Contributors: [Ayla Basha](https://github.com/spacegray), [Sam Ortega](https://www.github.com/alsm867), [Valeria Reynoso](https://www.github.com/valeriareynososf), [David A. Rogers](https://www.github.com/9ziggy9)
