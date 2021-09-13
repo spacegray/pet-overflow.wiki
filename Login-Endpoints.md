@@ -1,4 +1,4 @@
-### Demo user
+#### Demo user
 * `GET /user/0`
 
 #### User login
