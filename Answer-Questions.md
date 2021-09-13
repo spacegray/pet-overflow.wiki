@@ -1,2 +1,2 @@
 ## RESTFUL API ENDPOINTS
-METHOD: Post to /answer/:id
+METHOD: Post to /question/:id
