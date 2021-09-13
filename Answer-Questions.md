@@ -1,2 +1,2 @@
 #### RESTFUL API ENDPOINTS
-* `POST /answer/:id`
+* `POST /question/:id`
