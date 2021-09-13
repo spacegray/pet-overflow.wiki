@@ -1,7 +1,7 @@
-### Lookup question
+#### Lookup question
 * `GET /question/:id`
 
-### Search question
+#### Search question
 * `GET /question`
 
 #### Ask question
