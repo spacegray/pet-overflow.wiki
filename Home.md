@@ -1,1 +1,2 @@
-Welcome to the w12-project-planning wiki!
+# Welcome to the PetOverflow project WIKI.
+See side panel for project details and methods.
