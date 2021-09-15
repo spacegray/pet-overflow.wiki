@@ -1,5 +1,8 @@
 #### Demo user
-* `GET /user/0`
+* `POST /user/0/login`
 
 #### User login
-* `POST /user/:id/password`
+* `POST /user/:id/login`
+
+### User logout
+* `POST /user/:id/logout`
