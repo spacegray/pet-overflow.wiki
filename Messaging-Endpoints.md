@@ -4,5 +4,5 @@
 #### Look at messages
 * `GET /user/:id/inbox`
 
-### Look at message (singular)
+#### Look at message (singular)
 * `GET /user/:id/inbox/:mesId`
