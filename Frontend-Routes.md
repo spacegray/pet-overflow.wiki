@@ -13,6 +13,16 @@ Foreign Keys in italics.
 
 **ANSWERS** --(1:1 relationship through _userId_)--> **USERS**
 
+## USER LOGIN
+#### Demo user
+* `POST /user/0/login`
+
+#### User login
+* `POST /user/:id/login`
+
+#### User logout
+* `POST /user/:id/logout`
+
 ## QUESTIONS
 ---
 #### Get questions
