@@ -2,47 +2,22 @@
 # **Welcome to the PetOverflow project WIKI**
 _PetOverflow is a clone of StackOverflow with a pet theme. See side panel for project details and methods._
 ---
+### New account creation, log in, log out, and guest/demo login
+Account creation composed of following:
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (like viewing questions).
+* Logged in users are directed to their profile page which displays their questions and answers.
+* Logged out users are directed to a page displaying several recent questions.
 
-### General Content Flow
-1. Search Bar
-2. Nav Bar
-3. dropdown menu / favicon
+### General Navigation
+Navigation consists of the following features:
+* A search and navigation bar fixed to page top.
+* Navigation area contains a hamburger leading to user profile, direct messages and open questions.
+* Question pages consist of questions themselves as well as answers.
 
-### Landing Page
-* before login
-* splash page
-
-### Main Page
----
-##### Top Nav Bar
-from left to right will display
-* pet overflow logo 
-* communities 
-* seach input bar 
-* icon for users page 
-* messages box 
-* hamburger
-
-##### left side column Navigation links
-* Questions
-* Tags
-* Users
-
-##### middle of page is where questions are posted
-* shows upvotes and downvote scores
-* view count
-
-##### right side of page
-* Overflow Blog
-* Custom Filter
-
-##### Hamburger menu
-* Has communities listed:
-* Cat community
-* Dog community
-* Exotic pet community
-
-##### Users
-* have an inbox
-* profile page
-* direct messages
+### Questions and Answers
+Registered users can engage in the following interactions:
+* Post/deletion of questions on pet related matters.
+* Answer/answer deletion to questions on pet related matters.
+* Upvote/downvote of questions and answers.
