@@ -13,6 +13,14 @@ Foreign Keys in italics.
 
 **ANSWERS** --(1:1 relationship through _userId_)--> **USERS**
 
+## USER REGISTRATION
+#### Register
+* `POST /register`
+Instantiates a user object in user table.
+
+#### Remove user
+* `DELETE /user/:id`
+
 ## USER LOGIN
 #### Demo user
 * `POST /user/0/login`
