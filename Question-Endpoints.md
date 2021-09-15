@@ -1,11 +1,60 @@
-#### Lookup question
+# **SCHEMA**
+Foreign Keys in italics.
+
+**QUESTIONS**
+|PK|votes|views|content|createdAt|_userId_|_tagId_|_answerId_|
+
+**ANSWERS**
+|PK|votes|views|content|createdAt|_userId_|
+
+**QUESTIONS** --(1:many relationship through _answerId_)--> **ANSWERS**
+
+
+## QUESTIONS
+---
+#### Get questions
+* `GET /question`
+
+#### Look at question
 * `GET /question/:id`
 
-#### Search question
-* `GET /question`
+#### Question vote
+* `POST /question/:id/vote`
+
+#### Question down vote
+* `DELETE /question/:id/vote`
 
 #### Ask question
 * `POST /question`
+Instantiates "question" object in questions table. One question has many answers.
+answerId foreign key to answers table.
+
+#### Edit a question
+* `PATCH /question/:id`
+
+#### Delete question_tagId_
+* `DELETE /question/:id`
+
+## ANSWERS
+---
+#### Get answers
+* `GET /question/:id/answers`
+
+#### View answer
+* `GET /answers/:id`
+
+#### Edit answer
+* `PATCH /answers/:id`
+
+#### Delete answer
+* `DELETE /answers/:id`
 
 #### Answer question
-* `POST /question/:id`
+* `POST /question/:id/answers`
+Instantiates "answer" object in answers table.
+
+#### Answer vote
+* `POST /answers/:id/vote`
+
+#### Answer down vote
+* `DELETE /answer/:id/vote`
