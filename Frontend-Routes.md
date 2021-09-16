@@ -3,7 +3,7 @@
 
 ## USER REGISTRATION
 #### Register
-* `POST /register`
+* `POST /user/register`
 Instantiates a user object in user table.
 
 #### Remove user
@@ -29,9 +29,11 @@ Instantiates a user object in user table.
 
 #### Question vote
 * `POST /question/:id/vote`
+*store in table
 
 #### Question down vote
 * `DELETE /question/:id/vote`
+*delete from table
 
 #### Ask question
 * `POST /question`
