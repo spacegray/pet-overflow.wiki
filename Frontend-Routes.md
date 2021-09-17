@@ -70,6 +70,8 @@ Instantiates "answer" object in answers table.
 #### Answer down vote
 * `DELETE /answer/:id/vote`
 
+### Search Feature
+
 ## MESSAGING
 #### Direct message endpoint
 * `POST /user/:id/inbox`
