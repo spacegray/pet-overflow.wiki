@@ -20,7 +20,9 @@ Instantiates a user object in user table.
 * `POST /user/:id/logout`
 
 ## SEARCH BAR
-* `POST /search/:value/input`
+#### Enter values and return results that match
+* `POST /search/:input/value`
+* `GET /search/:results/value`
 
 ## QUESTIONS
 ---
@@ -32,11 +34,11 @@ Instantiates a user object in user table.
 
 #### Question vote
 * `POST /question/:id/vote`
-*store in table
+* store in table
 
 #### Question down vote
 * `DELETE /question/:id/vote`
-*delete from table
+* delete from table
 
 #### Ask question
 * `POST /question`
