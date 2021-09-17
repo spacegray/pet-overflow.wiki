@@ -1,6 +1,6 @@
 ### Minimum Viable Product
 
-### 1. New account creation & Demo Login
+### 1. New Account Creation & Demo Login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like posting questions and answering questions).
@@ -9,24 +9,24 @@
 
 ### 2. Hosting on Heroku
 
-### 3. Post a question
+### 3. Post a Question
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
 
-### 4. Answer question
+### 4. Answer Question
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
 * All users can view answers on questions.
 
-### 5. Voting on questions and answers
+### 5. Voting on Questions and Answers
 * Logged in users can vote on questions and answers.
 * Logged in users can remove their own vote from questions and answers.
 * All users can see how many votes a question or answer has.
 
-### 6. Delete questions / answers
+### 6. Delete Questions / Answers
 
-### 7. Search bar
+### 7. Search Bar
 * Once logged in, a user can search for key terms by entering values
 
 ### 8. Production README
@@ -41,7 +41,7 @@
 
 ## Bonus Features
 
-### 1. Direct messaging
+### 1. Direct Messaging
 * When logged in, users can view their inbox
 * Users may send messages to other users
 * Users can look at a message
@@ -52,6 +52,6 @@
 * Users can view a filtered feed for specific communities
 * Communities include: dog, cat, exotic pet
 
-### 3. Auto-fill feature on search bar
+### 3. Auto-fill on Search Bar
 * When a logged-in user enters values into the search bar it will auto-complete based on the input
  
