@@ -1,22 +1,22 @@
-MVP List
+1. [New account creation], login, logout, and Demo login (https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#user-login)
 
-1. New account creation, log in, log out, and Demo login
+2. [Hosting on Heroku](https://www.heroku.com/)
 
-2. Hosting on Heroku
+3. [Post a question](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#questions)
 
-3. Post a question
+4. [Answer question](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#answer-question)
 
-4. Answer question
+5. [Voting on questions and answers](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#answer-vote)
 
-5. Voting on questions and answers
+6. [Delete questions / answers](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#delete-question_tagid_)
 
-6. Delete questions / answers
+7. Search bar
 
 7. Production README
 
 Bonus Features
 
-1. Direct messaging
+1. [Direct messaging](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#messaging)
 
 2. Auto-fill feature on search bar
  
