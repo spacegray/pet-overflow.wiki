@@ -43,7 +43,7 @@ answerId foreign key to answers table.
 #### Edit a question
 * `PATCH /question/:id`
 
-#### Delete question_tagId_
+#### Delete question
 * `DELETE /question/:id`
 
 ## ANSWERS
