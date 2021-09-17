@@ -19,7 +19,7 @@ Instantiates a user object in user table.
 #### User logout
 * `POST /user/:id/logout`
 
-## Search Feature
+## SEARCH BAR
 * `POST /search/:value/input`
 
 ## QUESTIONS
