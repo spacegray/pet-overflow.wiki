@@ -14,10 +14,7 @@ Account creation composed of following:
 * Logged in users are directed to their profile page which displays their questions and answers.
 * Logged out users are directed to a page displaying several recent questions.
 
-##Search Feature
-*matches results using json through a database with a users search term
-*auto complete (bonus)
-
+### Search Feature
 
 ### General Navigation
 Navigation consists of the following features:
