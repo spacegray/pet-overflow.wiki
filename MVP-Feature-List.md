@@ -47,6 +47,11 @@
 * Users can look at a message
 * Users may delete messages
 
-### 2. Auto-fill feature on search bar
+### 2. Communities
+* Each question will be identified by a tag name that associates it to an animal type
+* Users can view a filtered feed for specific communities
+* Communities include: dog, cat, exotic pet
+
+### 3. Auto-fill feature on search bar
 * When a logged-in user enters values into the search bar it will auto-complete based on the input
  
