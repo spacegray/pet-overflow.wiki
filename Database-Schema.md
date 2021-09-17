@@ -1,5 +1,4 @@
-![](https://imgur.com/00bPSxb)
-
+![](https://i.imgur.com/00bPSxb.png)
 # **SCHEMA**
 Foreign Keys in italics.
 
