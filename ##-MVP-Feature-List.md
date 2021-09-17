@@ -39,7 +39,7 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-### Bonus Features
+## Bonus Features
 
 ### 1. Direct messaging
 * When logged in, users can view their inbox
