@@ -3,6 +3,9 @@
 ---
 _PetOverflow is a clone of StackOverflow with a pet theme. See side panel for project details and methods._
 
+### [Feature List](https://github.com/spacegray/pet-overflow/wiki/MVP-Feature-List)
+*Comprehensive list of features
+
 ### New account creation, log in, log out, and guest/demo login
 Account creation composed of following:
 * Users can sign up, log in, and log out.
