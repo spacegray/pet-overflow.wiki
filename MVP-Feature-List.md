@@ -1,4 +1,4 @@
-### Minimum Viable Product List
+### Minimum Viable Product
 
 ### 1. New account creation & Demo Login
 * Users can sign up, log in, and log out.
