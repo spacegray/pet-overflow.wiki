@@ -1,4 +1,4 @@
-1. [New account creation], login, logout, and Demo login (https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#user-login)
+1. [New account creation and Demo Login](https://github.com/spacegray/pet-overflow/wiki/Frontend-Routes#user-login)
 
 2. [Hosting on Heroku](https://www.heroku.com/)
 
