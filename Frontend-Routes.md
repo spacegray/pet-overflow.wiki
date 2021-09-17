@@ -19,6 +19,9 @@ Instantiates a user object in user table.
 #### User logout
 * `POST /user/:id/logout`
 
+## Search Feature
+* `POST /search/:value/input`
+
 ## QUESTIONS
 ---
 #### Get questions
@@ -69,9 +72,6 @@ Instantiates "answer" object in answers table.
 
 #### Answer down vote
 * `DELETE /answer/:id/vote`
-
-#### Search Feature
-* `POST /search/:value/input`
 
 ## MESSAGING
 #### Direct message endpoint
