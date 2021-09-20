@@ -21,8 +21,9 @@ Instantiates a user object in user table.
 
 ## SEARCH BAR
 #### Enter values and return results that match
-* `POST /search/:input/value`
-* `GET /search/:results/value`
+* `POST /search/getSearch`
+* `GET /search/results`
+find in req.body
 
 ## QUESTIONS
 ---
