@@ -14,7 +14,7 @@ Instantiates a user object in user table.
 * `POST /user/0/login`
 
 #### User login
-* `POST /user/:id/login`
+* `POST /user/login`
 
 #### User logout
 * `POST /user/:id/logout`
