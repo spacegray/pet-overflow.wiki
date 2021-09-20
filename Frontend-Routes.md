@@ -7,7 +7,7 @@
 Instantiates a user object in user table.
 
 #### Remove user
-* `DELETE /user/:id`
+* `POST /user/:id`
 
 ## USER LOGIN
 #### Demo user
