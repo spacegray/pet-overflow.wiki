@@ -7,29 +7,27 @@
 * Logged-in users are directed to their profile page which displays their questions.
 * Logged-out users are directed to a page displaying several recent questions.
 
-### 2. Hosting on Heroku
-
-### 3. Post a Question
+### 2. Post a Question
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
 
-### 4. Answer Question
+### 3. Answer Question
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
 * All users can view answers on questions.
 
-### 5. Voting on Questions and Answers
+### 4. Voting on Questions and Answers
 * Logged in users can vote on questions and answers.
 * Logged in users can remove their own vote from questions and answers.
 * All users can see how many votes a question or answer has.
 
-### 6. Delete Questions / Answers
+### 5. Delete Questions / Answers
 
-### 7. Search Bar
+### 6. Search Bar
 * Once logged in, a user can search for key terms by entering values
 
-### 8. Production README
+### 7. Production README
 * Brief explanation of what the app is and does.
 * How to start a development environment
 * Technologies used
