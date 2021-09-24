@@ -3,46 +3,40 @@
 
 ## USER REGISTRATION
 #### Register
-* `POST /user/register`
+* `POST /users/register`
 Instantiates a user object in user table.
-
-#### Remove user
-* `POST /user/:id`
 
 ## USER LOGIN
 #### Demo user
-* `POST /user/0/login`
+* `POST /users/demo`
 
 #### User login
-* `POST /user/login`
+* `POST /users/login`
 
 #### User logout
-* `POST /user/:id/logout`
+* `POST /users/logout`
 
 ## SEARCH BAR
 #### Enter values and return results that match
-* `POST /search/getSearch`
-* `GET /search/results`
-find in req.body
+* `POST /questions/search`
 
 ## QUESTIONS
 ---
 #### Get questions
-* `GET /question`
+* `GET /questions`
 
 #### Look at question
-* `GET /question/:id`
+* `GET /questions/:id`
 
 #### Question vote
-* `POST /question/:id/vote`
+* `POST /questions/:id/vote`
 * store in table
 
 #### Question down vote
-* `DELETE /question/:id/vote`
-* delete from table
+* `POST /questions/:id/downvote`
 
 #### Ask question
-* `POST /question`
+* `POST /questions/ask`
 Instantiates "question" object in questions table. One question has many answers.
 answerId foreign key to answers table.
 
@@ -74,14 +68,14 @@ Instantiates "answer" object in answers table.
 * `POST /answers/:id/vote`
 
 #### Answer down vote
-* `DELETE /answer/:id/vote`
+* `POST /answer/:id/downvote`
 
 ## MESSAGING
 #### Direct message endpoint
-* `POST /user/:id/inbox`
+* `POST /users/:id/inbox`
 
 #### Look at messages
-* `GET /user/:id/inbox`
+* `GET /users/:id/inbox`
 
 #### Look at message (singular)
-* `GET /user/:id/inbox/:mesId`
+* `GET /users/:id/inbox/:mesId`
