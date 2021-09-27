@@ -3,6 +3,8 @@
 ---
 _PetOverflow is a clone of StackOverflow with a pet theme. See side panel for project details and methods._
 
+https://pet-overflow.herokuapp.com/
+
 ### [Feature List](https://github.com/spacegray/pet-overflow/wiki/MVP-Feature-List)
 * Comprehensive list of features
 
