@@ -33,8 +33,5 @@
 ### 2. Auto-fill on Search Bar
 * When a logged-in user enters values into the search bar it will auto-complete based on the input
 
-### 3. Voting 
-* Users may vote on questions and answers
-
-### 4. Edit / delete Questions
+### 3. Edit / delete Questions
 * Users are able to edit or delete their questions
