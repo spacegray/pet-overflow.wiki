@@ -39,17 +39,9 @@
 
 ## Bonus Features
 
-### 1. Direct Messaging
-* When logged in, users can view their inbox
-* Users may send messages to other users
-* Users can look at a message
-* Users may delete messages
+### 1. Edit & delete on User's questions
 
-### 2. Communities
-* Each question will be identified by a tag name that associates it to an animal type
-* Users can view a filtered feed for specific communities
-* Communities include: dog, cat, exotic pet
-
-### 3. Auto-fill on Search Bar
+### 2. Auto-fill on Search Bar
 * When a logged-in user enters values into the search bar it will auto-complete based on the input
- 
+
+### 3. Voting - Users may vote on questions and answers
