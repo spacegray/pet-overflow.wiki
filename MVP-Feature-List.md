@@ -40,8 +40,10 @@
 ## Bonus Features
 
 ### 1. Edit & delete on User's questions
+* A user may edit or delete their own questions, but not any other questions
 
 ### 2. Auto-fill on Search Bar
 * When a logged-in user enters values into the search bar it will auto-complete based on the input
 
-### 3. Voting - Users may vote on questions and answers
+### 3. Voting 
+* Users may vote on questions and answers
