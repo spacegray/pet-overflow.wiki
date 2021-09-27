@@ -22,20 +22,8 @@
 * Logged in users can remove their own vote from questions and answers.
 * All users can see how many votes a question or answer has.
 
-### 5. Delete Questions / Answers
-
-### 6. Search Bar
+### 5. Search Bar
 * Once logged in, a user can search for key terms by entering values
-
-### 7. Production README
-* Brief explanation of what the app is and does.
-* How to start a development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
 
 ## Bonus Features
 
@@ -47,3 +35,6 @@
 
 ### 3. Voting 
 * Users may vote on questions and answers
+
+### 4. Edit / delete Questions
+* Users are able to edit or delete their questions
